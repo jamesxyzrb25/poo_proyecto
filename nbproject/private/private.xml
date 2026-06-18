@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/James/Documents/UTP/IV%20Ciclo/POO/POO_Proyecto/src/interfaces/ICrud.java</file>
+            <file>file:/C:/Users/James/Documents/UTP/IV%20Ciclo/POO/POO_Proyecto/src/gui/FrmDistrito.java</file>
+            <file>file:/C:/Users/James/Documents/UTP/IV%20Ciclo/POO/POO_Proyecto/src/dao/MySqlAlumnoDAO.java</file>
+            <file>file:/C:/Users/James/Documents/UTP/IV%20Ciclo/POO/POO_Proyecto/src/utils/MySqlConexion.java</file>
+            <file>file:/C:/Users/James/Documents/UTP/IV%20Ciclo/POO/POO_Proyecto/src/gui/FrmAlumnos.java</file>
+            <file>file:/C:/Users/James/Documents/UTP/IV%20Ciclo/POO/POO_Proyecto/src/clases/Distrito.java</file>
+            <file>file:/C:/Users/James/Documents/UTP/IV%20Ciclo/POO/POO_Proyecto/src/dao/MySqlDistritoDAO.java</file>
+            <file>file:/C:/Users/James/Documents/UTP/IV%20Ciclo/POO/POO_Proyecto/src/clases/Alumno.java</file>
+        </group>
+    </open-files>
+</project-private>
